@@ -5,7 +5,11 @@ import Main from './page/Main.jsx';
 import Calc from './page/Calc.jsx';
 import Dark from './page/Dark.jsx';
 import StudentInfo from './page/StudentInfo.jsx';
+import Axios1 from './page/axios/Axios보내기.jsx';
+
 import './App.css';
+
+
 
 function App() {
   // const [count, setCount] = useState(0)
@@ -26,6 +30,8 @@ function App() {
           <Route path={"/dark"} element={<Dark />}></Route>
 
           <Route path={"/studentinfo"} element={<StudentInfo />}></Route>
+
+          <Route path={"/axios1"} element={<Axios1 />}></Route>
         </Routes>
 
       </BrowserRouter>
